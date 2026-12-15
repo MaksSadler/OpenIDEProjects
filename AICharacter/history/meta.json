@@ -1,0 +1,133 @@
+{
+  "exported_at": "2026-12-15T18:44:59+03:00",
+  "source_database": "C:\\Users\\max0s\\.local\\share\\opencode\\opencode.db",
+  "snapshot_method": "sqlite3 backup API (read-only, консистентный снимок живой БД)",
+  "workspace": "C:\\Users\\max0s\\OpenIDEProjects\\AICharacter",
+  "dialog_count": 1,
+  "dialog_order": [
+    {
+      "order": 1,
+      "slug": "01-a-i-character",
+      "session_id": "ses_d8a7aab77ffeapC25fwvZ4pj1B",
+      "title": "Переход в папку AICharacter",
+      "directory": "C:/Users/max0s/OpenIDEProjects/AICharacter",
+      "model": "opencode/deepseek-v4.1-flash-free (high)",
+      "started": "2026-12-14T20:06:41+03:00",
+      "updated": "2026-12-15T18:44:55+03:00",
+      "dialog_file": "01-a-i-character/dialog.md",
+      "actions_file": "01-a-i-character/actions.jsonl",
+      "stats": {
+        "messages": 118,
+        "user_messages": 4,
+        "assistant_texts": 6,
+        "tool_calls": 163,
+        "tool_errors": 2,
+        "reasoning_parts": 89,
+        "synthetic_events": 5
+      }
+    }
+  ],
+  "other_sessions": [
+    {
+      "session_id": "ses_ebf9af77cffeWtpXs2E13C1wmH",
+      "title": "Что открыто в background.js",
+      "directory": "C:/Users/max0s/OpenIDEProjects/TestOtherPlugins",
+      "started": "2026-10-15T19:28:45+03:00",
+      "updated": "2026-10-15T19:39:37+03:00",
+      "messages": 20,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_ebf83eaefffe49yZ4U5UmifDGq",
+      "title": "Колесо фортуны на Python с фильмами",
+      "directory": "C:/Users/max0s/OpenIDEProjects/WheelOfFortune",
+      "started": "2026-10-15T19:53:56+03:00",
+      "updated": "2026-10-15T22:39:52+03:00",
+      "messages": 124,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_ebedfbea1ffecK31ESwOgR5OBW",
+      "title": null,
+      "directory": "C:/Users/max0s/OpenIDEProjects/TestOtherPlugins",
+      "started": "2026-10-15T22:53:15+03:00",
+      "updated": "2026-10-15T22:53:15+03:00",
+      "messages": 2,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_e298e9f32ffeRdFAKSMkA7vyVd",
+      "title": null,
+      "directory": "C:/Music Projects/Projects/AbletonAI",
+      "started": "2026-11-13T22:45:17+03:00",
+      "updated": "2026-11-13T22:45:17+03:00",
+      "messages": 0,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_e15be62a7ffeSJP2JiwZdrPed1",
+      "title": null,
+      "directory": "C:/Users/max0s/OpenIDEProjects/TestOtherPlugins",
+      "started": "2026-11-17T19:05:31+03:00",
+      "updated": "2026-11-17T19:05:31+03:00",
+      "messages": 0,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_e15be0021ffewV0aV6ppdnlP23",
+      "title": null,
+      "directory": "C:/Users/max0s/OpenIDEProjects/TestOtherPlugins",
+      "started": "2026-11-17T19:05:56+03:00",
+      "updated": "2026-11-17T19:05:56+03:00",
+      "messages": 0,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_e15bdf4d3ffedOo98iP1Nojl33",
+      "title": "Замедлить остановку колеса",
+      "directory": "C:/Users/max0s/OpenIDEProjects/TestOtherPlugins",
+      "started": "2026-11-17T19:05:59+03:00",
+      "updated": "2026-11-17T19:12:53+03:00",
+      "messages": 24,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_e15b3d0a3ffeGUyMKIdlM9os9T",
+      "title": null,
+      "directory": "C:/Users/max0s/OpenIDEProjects/TestLocalLLMAIAgents",
+      "started": "2026-11-17T19:17:03+03:00",
+      "updated": "2026-11-17T19:17:03+03:00",
+      "messages": 0,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_e102f6939ffejDQCHflvSmmJmb",
+      "title": "Файлы в проекте",
+      "directory": "C:/Users/max0s/OpenIDEProjects/TestLocalLLMAIAgents",
+      "started": "2026-11-18T20:59:47+03:00",
+      "updated": "2026-11-18T21:08:38+03:00",
+      "messages": 43,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    },
+    {
+      "session_id": "ses_d8a99c047ffe8gRjlyRYtYuKpe",
+      "title": "Список файлов проекта",
+      "directory": "C:/Users/max0s/OpenIDEProjects/WheelOfFortune",
+      "started": "2026-12-14T19:32:44+03:00",
+      "updated": "2026-12-14T19:33:05+03:00",
+      "messages": 4,
+      "reason_not_included": "другой проект / другая рабочая папка"
+    }
+  ],
+  "unavailable": [
+    "Системные промпты и окружение, отправлявшиеся модели, база OpenCode не хранит как сообщения (остаются только служебные уведомления о смене инструкций/даты).",
+    "Reasoning-трейсы модели сохранены в actions.jsonl (kind=reasoning), но не выводятся в dialog.md.",
+    "События после момента снимка БД (включая финальный ответ на запрос о выгрузке и шаги после снимка) в автоматический экспорт не попадают; финальный ответ сохранён вручную в 01-ai-character/final-answer-04.md.",
+    "Логи фоновых shell-заданий лежат вне БД (каталог .local/share/opencode/shell) и в выгрузку не входят; в actions.jsonl попадают только результаты вызовов shell из сессии.",
+    "Диалоги по другим проектам в выгрузку не включены (их метаданные перечислены в meta.json → other_sessions). Книга/панель OpenCode как отдельный артефакт недоступна — только эта БД."
+  ],
+  "limits": [
+    "В выгрузку попадает только то, что OpenCode хранит в своей SQLite-базе.",
+    "Содержимое инструментов сохранено в том виде, в каком его вернул инструмент; очень большие выводы могли быть усечены харнессом."
+  ]
+}

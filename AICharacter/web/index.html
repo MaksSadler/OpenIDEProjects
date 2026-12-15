@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Лина — живой собеседник</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌧</text></svg>" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>живой собеседник</span>
+    </div>
+    <div class="connection" id="connection" data-state="connecting">
+      <span class="connection-dot"></span>
+      <span class="connection-text">подключаюсь…</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="profile">
+        <div class="avatar-wrap" id="avatar-wrap">
+          <div class="avatar" id="avatar">Л</div>
+          <div class="avatar-ring"></div>
+        </div>
+        <h1 class="name" id="char-name">Лина</h1>
+        <p class="occupation" id="char-occupation">книжный магазин, зины, остывший кофе</p>
+        <p class="mood-label" id="mood-label">…</p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">состояние</h2>
+        <div class="meter" data-meter="valence">
+          <div class="meter-head"><span>настроение</span><span class="meter-note" id="valence-note">—</span></div>
+          <div class="meter-track"><div class="meter-fill mood-fill" id="valence-fill"></div></div>
+        </div>
+        <div class="meter" data-meter="arousal">
+          <div class="meter-head"><span>возбуждение</span><span class="meter-note" id="arousal-note">—</span></div>
+          <div class="meter-track"><div class="meter-fill arousal-fill" id="arousal-fill"></div></div>
+        </div>
+        <div class="meter" data-meter="energy">
+          <div class="meter-head"><span>энергия</span><span class="meter-note" id="energy-note">—</span></div>
+          <div class="meter-track"><div class="meter-fill energy-fill" id="energy-fill"></div></div>
+        </div>
+        <div class="meter" data-meter="connection">
+          <div class="meter-head"><span>тянет к людям</span><span class="meter-note" id="connection-note">—</span></div>
+          <div class="meter-track"><div class="meter-fill connection-fill" id="connection-fill"></div></div>
+        </div>
+        <div class="chips" id="emotion-chips"></div>
+      </section>
+
+      <section class="panel goals-panel">
+        <h2 class="panel-title">своя жизнь</h2>
+        <ul class="goals" id="goals"></ul>
+      </section>
+
+      <section class="panel adapt-panel">
+        <div class="panel-head">
+          <h2 class="panel-title">адаптация</h2>
+          <button type="button" class="reset-btn" id="reset-adapt" title="Вернуть начальные параметры и очистить журнал">сброс</button>
+        </div>
+        <p class="adapt-summary" id="adapt-summary">пока без изменений</p>
+        <ul class="adapt-events" id="adapt-events"></ul>
+      </section>
+
+      <footer class="sidebar-footer">
+        <span id="stats">—</span>
+        <a href="/api/adaptation" target="_blank" rel="noreferrer">adaptation.json</a>
+      </footer>
+    </aside>
+
+    <section class="chat">
+      <div class="messages" id="messages" aria-live="polite"></div>
+
+      <div class="typing" id="typing" hidden>
+        <span></span><span></span><span></span>
+      </div>
+
+      <form class="composer" id="composer" autocomplete="off">
+        <textarea id="input" rows="1" placeholder="Напиши что-нибудь…" maxlength="4000"></textarea>
+        <button type="submit" id="send" title="Отправить (Enter)" aria-label="Отправить">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+        </button>
+      </form>
+      <p class="composer-hint">Enter — отправить, Shift+Enter — новая строка. Она может написать первой.</p>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
